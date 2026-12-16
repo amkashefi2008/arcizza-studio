@@ -1,5 +1,5 @@
 # Arcizza Studio
-
+![Arcizza Studio Preview](Screenshot%202026-12-14%20120627.png)
 ### Architecture & Design Portfolio Website
 
 🌐 **Live Website:** [https://arcizza.com](https://arcizza.com)
